@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/api/badge/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9?owner=lixians253&repo=dog-yelp-review&label=make.fun)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
-[![make.fun](https://make.fun/api/badge/round/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/1?owner=lixians253&repo=dog-yelp-review&label=make.fun)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
-[![make.fun](https://make.fun/api/badge/standing/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9?owner=lixians253&repo=dog-yelp-review&label=make.fun)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/lixians253/dog-yelp-review/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![reward](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/lixians253/dog-yelp-review/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
 
 # A Dog's One-Line Yelp Review
 
